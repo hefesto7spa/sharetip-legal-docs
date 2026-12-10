@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Documents - ShareTip</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 1em;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 2em;
+        }
+        .logo h2 {
+            color: #3498db;
+            font-size: 2em;
+            margin: 0;
+            font-weight: 300;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 3em;
+        }
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 2em 0;
+        }
+        .document-card {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 25px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .document-card:hover {
+            border-color: #3498db;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.15);
+            text-decoration: none;
+            color: inherit;
+        }
+        .document-card h3 {
+            color: #2c3e50;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        .document-card p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        .document-card .icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .card-privacy { border-left: 5px solid #e74c3c; }
+        .card-terms { border-left: 5px solid #f39c12; }
+        .card-community { border-left: 5px solid #27ae60; }
+
+        .card-privacy .icon { color: #e74c3c; }
+        .card-terms .icon { color: #f39c12; }
+        .card-community .icon { color: #27ae60; }
+
+        .last-updated {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 2em 0;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 3em;
+            padding-top: 2em;
+            border-top: 1px solid #eee;
+            color: #666;
+        }
+        .footer a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            h1 { font-size: 2em; }
+            .documents-grid { grid-template-columns: 1fr; }
+        }
+        .lang-switch { text-align: right; font-size: 0.9em; color: #666; margin-bottom: 1em; }
+        .lang-switch a { color: #3498db; text-decoration: none; }
+        .lang-switch a:hover { text-decoration: underline; }
+        .lang-switch .current { color: #2c3e50; font-weight: 600; }
+        .translation-note { text-align: center; color: #666; font-size: 0.9em; margin: -1em 0 2em; }
+        .translation-note a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="lang-switch" aria-label="Idioma / Language / Idioma"><a href="../index.html" hreflang="es" lang="es">Español</a> · <span class="current" aria-current="page">English</span> · <a href="../pt/index.html" hreflang="pt-BR" lang="pt-BR">Português</a></nav>
+        <div class="logo">
+            <h2>ShareTip</h2>
+        </div>
+
+        <h1>Legal Documents</h1>
+
+        <div class="subtitle">
+            Transparency and trust on our social platform for sports predictions
+        </div>
+
+        <p class="translation-note">This is a translation for convenience. If there is any difference, the <a href="../index.html" hreflang="es">Spanish version</a> prevails.</p>
+
+        <div class="last-updated">
+            <strong>📅 Last updated:</strong> September 28, 2025
+        </div>
+
+        <div class="documents-grid">
+            <a href="privacy-policy.html" class="document-card card-privacy">
+                <span class="icon">🛡️</span>
+                <h3>Privacy Policy</h3>
+                <p>Find out how we protect and use your personal information on ShareTip. Detailed information about data collection, use, security and your rights.</p>
+                <small><strong>Includes:</strong> Data protection, tips system, social interactions</small>
+            </a>
+
+            <a href="terms-of-service.html" class="document-card card-terms">
+                <span class="icon">📋</span>
+                <h3>Terms of Service</h3>
+                <p>Learn the rules and conditions for using ShareTip safely and responsibly. Rights, responsibilities and acceptable use of the platform.</p>
+                <small><strong>Includes:</strong> Acceptable use, tips system, intellectual property</small>
+            </a>
+
+            <a href="community-guidelines.html" class="document-card card-community">
+                <span class="icon">🤝</span>
+                <h3>Community Guidelines</h3>
+                <p>Let's build a positive and respectful community together. Guidelines for healthy interactions, appropriate content and good sportsmanship.</p>
+                <small><strong>Includes:</strong> Expected conduct, moderation, recognition</small>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p><strong>ShareTip</strong> - Social platform for sports predictions</p>
+            <p>
+                📧 Legal contact: <a href="mailto:legal@sharetip.app">legal@sharetip.app</a> |
+                💬 Support: <a href="mailto:support@sharetip.app">support@sharetip.app</a>
+            </p>
+            <p><small>
+                These documents are updated periodically.
+                We will notify you of significant changes through the app.
+            </small></p>
+        </div>
+    </div>
+</body>
+</html>

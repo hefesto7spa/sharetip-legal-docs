@@ -118,10 +118,15 @@
             h1 { font-size: 2em; }
             .documents-grid { grid-template-columns: 1fr; }
         }
+        .lang-switch { text-align: right; font-size: 0.9em; color: #666; margin-bottom: 1em; }
+        .lang-switch a { color: #3498db; text-decoration: none; }
+        .lang-switch a:hover { text-decoration: underline; }
+        .lang-switch .current { color: #2c3e50; font-weight: 600; }
     </style>
 </head>
 <body>
     <div class="container">
+        <nav class="lang-switch" aria-label="Idioma / Language / Idioma"><span class="current" aria-current="page">Español</span> · <a href="en/index.html" hreflang="en" lang="en">English</a> · <a href="pt/index.html" hreflang="pt-BR" lang="pt-BR">Português</a></nav>
         <div class="logo">
             <h2>ShareTip</h2>
         </div>
